@@ -1,0 +1,1117 @@
+canonical_identifier: bkk:krp/KR6b0001/v1
+canonical_location: https://kanripo.org/bkk/KR6b0001/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 六度集經
+  identifiers:
+    alt_id:
+    - T03n0152
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T03/T03n0152.xml
+    old_id: T03n0152
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 磧乙-CB
+  label: 磧乙-CB
+  source_xml_id: wit6
+- short: ？
+  label: ？
+  source_xml_id: wit8
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit4
+- short: 磧-CB
+  label: 磧-CB
+  source_xml_id: wit7
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6b0001_000.yaml, hash: 'sha256:9347e50fb803ed8e4a5807a8b35d837d432a3a87ec6c571f6c861612c41fb3db'}
+  - {seq: 1, filename: KR6b0001_001.yaml, hash: 'sha256:88c686b59e46a5bf55b18b524ae4a26d41ef14379a55e57a83206a46cfa4b7d4'}
+  - {seq: 2, filename: KR6b0001_002.yaml, hash: 'sha256:c7c6131fd0ebaec5bc1e056ba3d908ccfea918c0b3ea6fec2e62bed22693eb7e'}
+  - {seq: 3, filename: KR6b0001_003.yaml, hash: 'sha256:3cff659d6ff2b06d147f847c39bc8e794267660cd03881f59cebed2207bf8feb'}
+  - {seq: 4, filename: KR6b0001_004.yaml, hash: 'sha256:b03830761c3da2259e9b592c35a0f35fe4095eaaaddd1d1ac388aef244228d4c'}
+  - {seq: 5, filename: KR6b0001_005.yaml, hash: 'sha256:33b7bc36bcb63929230855c15225bd8a5a58628b27c5d4a0a182245e694a8ec8'}
+  - {seq: 6, filename: KR6b0001_006.yaml, hash: 'sha256:0991e4a2686c663cb41f7922cfdaa59fd97f075238618372627e97ec8c1c1216'}
+  - {seq: 7, filename: KR6b0001_007.yaml, hash: 'sha256:025e98fcdee1a9d4a713efdbadd494d8dd708ff8635100413cc1b122a62dab3e'}
+  - {seq: 8, filename: KR6b0001_008.yaml, hash: 'sha256:0e9c7ceaf568557d3ba8119e1817bc6562b64c565e0ca65e875353e8e50cb663'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6b0001_001.markers.yaml, hash: 'sha256:58e5e8c90af8599899a6e3a9198ea0d0af63398020facf8b7176e3e61f985ef3'}
+  - {seq: 2, role: markers, filename: assets/KR6b0001_002.markers.yaml, hash: 'sha256:9aff09ca2308799fd41b5459525a1aa999b0fdc812cbb7cda58d37f6b6db6821'}
+  - {seq: 3, role: markers, filename: assets/KR6b0001_003.markers.yaml, hash: 'sha256:6f6a14cb0ea811b11f51e4d36cd5f933bbb59093d900d801f59ce48e83127f1e'}
+  - {seq: 4, role: markers, filename: assets/KR6b0001_004.markers.yaml, hash: 'sha256:ca05f058fa244c8c21cad7a3e82061d4f24fdf828f711dcf71697737f83faae1'}
+  - {seq: 5, role: markers, filename: assets/KR6b0001_005.markers.yaml, hash: 'sha256:93075bb784b74e31862adf392990c61702bd2e6172a0ab180c3b625665ad0580'}
+  - {seq: 6, role: markers, filename: assets/KR6b0001_006.markers.yaml, hash: 'sha256:84ba5174164a843b5e213425f22a23b078ea9073b058ad9a369e73ac7439c991'}
+  - {seq: 7, role: markers, filename: assets/KR6b0001_007.markers.yaml, hash: 'sha256:9af716a4a710590a6e55894105e0fc25e21bdbf7166e88218df4c07ea55a3da9'}
+  - {seq: 8, role: markers, filename: assets/KR6b0001_008.markers.yaml, hash: 'sha256:15c927837d64eaeec4dbd0909307d8a4faaa2cb1ee991a58c283539872f6fd9f'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6b0001_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 6833
+  label: 六度集經卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6b0001_T_001-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 1 布施度無極章
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6b0001_T_001-mulu-2
+    span:
+    - body
+    - 217
+    - 217
+  label: 1 〔菩薩本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6b0001_T_001-mulu-3
+    span:
+    - body
+    - 523
+    - 523
+  label: 2 〔薩波達王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6b0001_T_001-mulu-4
+    span:
+    - body
+    - 1182
+    - 1182
+  label: 3 〔貧人本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6b0001_T_001-mulu-5
+    span:
+    - body
+    - 1793
+    - 1793
+  label: 4 〔菩薩本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6b0001_T_001-mulu-6
+    span:
+    - body
+    - 2078
+    - 2078
+  label: 5 〔乾夷王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6b0001_T_001-mulu-7
+    span:
+    - body
+    - 2419
+    - 2419
+  label: 6 〔國王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6b0001_T_001-mulu-8
+    span:
+    - body
+    - 3126
+    - 3126
+  label: 7 〔國王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6b0001_T_001-mulu-9
+    span:
+    - body
+    - 3610
+    - 3610
+  label: 8 〔仙歎理家本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6b0001_T_001-mulu-10
+    span:
+    - body
+    - 4119
+    - 4119
+  label: 9 〔普施商主本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6b0001_T_001-mulu-11
+    span:
+    - body
+    - 5503
+    - 5503
+  label: 10 〔長壽王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6b0001_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 6614
+  label: 六度集經卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6b0001_T_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 11 波耶王經〔波耶王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6b0001_T_002-mulu-2
+    span:
+    - body
+    - 629
+    - 629
+  label: 12 波羅奈國王經〔迦蘭王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6b0001_T_002-mulu-3
+    span:
+    - body
+    - 1253
+    - 1253
+  label: 13 薩和檀王經〔薩和檀王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6b0001_T_002-mulu-4
+    span:
+    - body
+    - 2189
+    - 2189
+  label: 14 須大拏經〔須大拏太子本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6b0001_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 6973
+  label: 六度集經卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6b0001_T_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 15 〔和默王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6b0001_T_003-mulu-2
+    span:
+    - body
+    - 636
+    - 636
+  label: 16 四姓經
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6b0001_T_003-mulu-3
+    span:
+    - body
+    - 1138
+    - 1138
+  label: 17 〔維藍梵志本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6b0001_T_003-mulu-4
+    span:
+    - body
+    - 1668
+    - 1668
+  label: 18 〔鹿王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6b0001_T_003-mulu-5
+    span:
+    - body
+    - 2184
+    - 2184
+  label: 19 〔鵠鳥本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6b0001_T_003-mulu-6
+    span:
+    - body
+    - 2342
+    - 2342
+  label: 20 〔孔雀王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6b0001_T_003-mulu-7
+    span:
+    - body
+    - 3003
+    - 3003
+  label: 21 〔兔王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6b0001_T_003-mulu-8
+    span:
+    - body
+    - 3343
+    - 3343
+  label: 22 〔理家本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6b0001_T_003-mulu-9
+    span:
+    - body
+    - 3809
+    - 3809
+  label: 23 〔國王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6b0001_T_003-mulu-10
+    span:
+    - body
+    - 4589
+    - 4589
+  label: 24 〔梵志本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6b0001_T_003-mulu-11
+    span:
+    - body
+    - 4972
+    - 4972
+  label: 25 〔理家本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6b0001_T_003-mulu-12
+    span:
+    - body
+    - 6463
+    - 6463
+  label: 26 〔沙門本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0001_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 9684
+  label: 六度集經卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0001_T_004-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 2 戒度無極章
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0001_T_004-mulu-2
+    span:
+    - body
+    - 102
+    - 102
+  label: 27 〔清信士本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0001_T_004-mulu-3
+    span:
+    - body
+    - 603
+    - 603
+  label: 28 〔象王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0001_T_004-mulu-4
+    span:
+    - body
+    - 1213
+    - 1213
+  label: 29 〔鸚鵡王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0001_T_004-mulu-5
+    span:
+    - body
+    - 1540
+    - 1540
+  label: 30 〔法施太子本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0001_T_004-mulu-6
+    span:
+    - body
+    - 2378
+    - 2378
+  label: 31 〔國王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0001_T_004-mulu-7
+    span:
+    - body
+    - 2849
+    - 2849
+  label: 32 〔凡夫本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0001_T_004-mulu-8
+    span:
+    - body
+    - 3118
+    - 3118
+  label: 33 〔貧商人本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0001_T_004-mulu-9
+    span:
+    - body
+    - 3335
+    - 3335
+  label: 34 〔貧道士本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0001_T_004-mulu-10
+    span:
+    - body
+    - 3488
+    - 3488
+  label: 35 〔童子本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0001_T_004-mulu-11
+    span:
+    - body
+    - 3764
+    - 3764
+  label: 36 〔兄（獼猴）本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0001_T_004-mulu-12
+    span:
+    - body
+    - 4104
+    - 4104
+  label: 37 〔長者本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0001_T_004-mulu-13
+    span:
+    - body
+    - 4806
+    - 4806
+  label: 38 太子墓魄經〔墓魄太子本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0001_T_004-mulu-14
+    span:
+    - body
+    - 5744
+    - 5744
+  label: 39 彌蘭經〔彌蘭王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0001_T_004-mulu-15
+    span:
+    - body
+    - 6624
+    - 6624
+  label: 40 頂生聖王經〔頂生王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0001_T_004-mulu-16
+    span:
+    - body
+    - 7645
+    - 7645
+  label: 41 普明王經〔普明王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6b0001_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 10323
+  label: 六度集經卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6b0001_T_005-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 3 忍辱度無極章
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6b0001_T_005-mulu-2
+    span:
+    - body
+    - 252
+    - 252
+  label: 42 〔菩薩本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6b0001_T_005-mulu-3
+    span:
+    - body
+    - 393
+    - 393
+  label: 43 〔睒道士本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6b0001_T_005-mulu-4
+    span:
+    - body
+    - 1318
+    - 1318
+  label: 44 〔羼提和梵志本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6b0001_T_005-mulu-5
+    span:
+    - body
+    - 2103
+    - 2103
+  label: 45 〔童子本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6b0001_T_005-mulu-6
+    span:
+    - body
+    - 3425
+    - 3425
+  label: 46 〔國王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6b0001_T_005-mulu-7
+    span:
+    - body
+    - 4378
+    - 4378
+  label: 47 〔獼猴本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6b0001_T_005-mulu-8
+    span:
+    - body
+    - 4636
+    - 4636
+  label: 48 〔龍本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6b0001_T_005-mulu-9
+    span:
+    - body
+    - 5006
+    - 5006
+  label: 49 〔難王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6b0001_T_005-mulu-10
+    span:
+    - body
+    - 6108
+    - 6108
+  label: 50 〔盤達龍王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6b0001_T_005-mulu-11
+    span:
+    - body
+    - 7129
+    - 7129
+  label: 51 雀王經〔雀王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6b0001_T_005-mulu-12
+    span:
+    - body
+    - 7359
+    - 7359
+  label: 52 之裸國經〔叔本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6b0001_T_005-mulu-13
+    span:
+    - body
+    - 7774
+    - 7774
+  label: 53 六年守飢畢罪經〔國王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6b0001_T_005-mulu-14
+    span:
+    - body
+    - 8490
+    - 8490
+  label: 54 釋家畢罪經
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 9158
+  label: 六度集經卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 4 精進度無極章
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-2
+    span:
+    - body
+    - 164
+    - 164
+  label: 55 〔凡人本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-3
+    span:
+    - body
+    - 558
+    - 558
+  label: 56 〔獼猴王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-4
+    span:
+    - body
+    - 908
+    - 908
+  label: 57 〔鹿王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-5
+    span:
+    - body
+    - 1278
+    - 1278
+  label: 58 〔修凡鹿王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-6
+    span:
+    - body
+    - 2004
+    - 2004
+  label: 59 〔驅耶馬王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-7
+    span:
+    - body
+    - 2310
+    - 2310
+  label: 60 〔魚王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-8
+    span:
+    - body
+    - 2467
+    - 2467
+  label: 61 〔龜王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-9
+    span:
+    - body
+    - 2652
+    - 2652
+  label: 62 〔鸚鵡王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-10
+    span:
+    - body
+    - 2927
+    - 2927
+  label: 63 〔鴿王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-11
+    span:
+    - body
+    - 3142
+    - 3142
+  label: 64 蜜蜂王經〔精進辨比丘本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-12
+    span:
+    - body
+    - 3925
+    - 3925
+  label: 65 佛以三事笑經〔清信士本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-13
+    span:
+    - body
+    - 4524
+    - 4524
+  label: 66 小兒聞法即解經〔小兒本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-14
+    span:
+    - body
+    - 5534
+    - 5534
+  label: 67 殺身濟賈人經〔商人本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-15
+    span:
+    - body
+    - 5947
+    - 5947
+  label: 68 〔童子本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-16
+    span:
+    - body
+    - 6374
+    - 6374
+  label: 69 調達教人為惡經〔天王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-17
+    span:
+    - body
+    - 6642
+    - 6642
+  label: 70 殺龍濟一國經〔兄本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-18
+    span:
+    - body
+    - 7179
+    - 7179
+  label: 71 彌勒為女人身經〔帝釋本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-19
+    span:
+    - body
+    - 7866
+    - 7866
+  label: 72 女人求願經〔婦人本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0001_T_006-mulu-20
+    span:
+    - body
+    - 8666
+    - 8666
+  label: 73 然燈授決經〔獨母本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6b0001_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 6945
+  label: 六度集經卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6b0001_T_007-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 5 禪度無極章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6b0001_T_007-mulu-2
+    span:
+    - body
+    - 21
+    - 21
+  label: 74 〔得禪法〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6b0001_T_007-mulu-3
+    span:
+    - body
+    - 731
+    - 731
+  label: 75 〔比丘得禪〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6b0001_T_007-mulu-4
+    span:
+    - body
+    - 1187
+    - 1187
+  label: 76 〔菩薩得禪〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6b0001_T_007-mulu-5
+    span:
+    - body
+    - 2779
+    - 2779
+  label: 77 〔太子得禪〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6b0001_T_007-mulu-6
+    span:
+    - body
+    - 3257
+    - 3257
+  label: 78 〔太子得禪〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6b0001_T_007-mulu-7
+    span:
+    - body
+    - 3958
+    - 3958
+  label: 79 〔太子得禪〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6b0001_T_007-mulu-8
+    span:
+    - body
+    - 4621
+    - 4621
+  label: 80 〔佛得禪〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6b0001_T_007-mulu-9
+    span:
+    - body
+    - 5288
+    - 5288
+  label: 81 〔常悲菩薩本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6b0001_T_007-mulu-10
+    span:
+    - body
+    - 6304
+    - 6304
+  label: 82 〔那賴梵志本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6b0001_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 10291
+  label: 六度集經卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6b0001_T_008-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 6 明度無極章
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6b0001_T_008-mulu-2
+    span:
+    - body
+    - 21
+    - 21
+  label: 83 〔須羅太子本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6b0001_T_008-mulu-3
+    span:
+    - body
+    - 2525
+    - 2525
+  label: 84 遮羅國王經〔太子本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6b0001_T_008-mulu-4
+    span:
+    - body
+    - 3997
+    - 3997
+  label: 85 菩薩以明離鬼妻經〔凡人本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6b0001_T_008-mulu-5
+    span:
+    - body
+    - 4505
+    - 4505
+  label: 86 儒童受決經〔儒童梵志本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6b0001_T_008-mulu-6
+    span:
+    - body
+    - 5447
+    - 5447
+  label: 87 摩調王經〔南王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6b0001_T_008-mulu-7
+    span:
+    - body
+    - 6744
+    - 6744
+  label: 88 阿離念彌經〔阿離念彌長者本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6b0001_T_008-mulu-8
+    span:
+    - body
+    - 8179
+    - 8179
+  label: 89 鏡面王經〔鏡面王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6b0001_T_008-mulu-9
+    span:
+    - body
+    - 9074
+    - 9074
+  label: 90 察微王經〔察微王本生〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6b0001_T_008-mulu-10
+    span:
+    - body
+    - 9824
+    - 9824
+  label: 91 梵摩皇經
+  type: mulu
+  level: 1
+hash: sha256:40fd6f9055edd6bed9874edbb3f96a565f37b1c718e8ecd55149323560ff4b20
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
